@@ -2,99 +2,82 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Alex Johnson
-  given: Alex
-  family: Johnson
-postnominals: []
+  display: 肖可扬 (Ke Yang Xiao)
+  given: 可扬
+  family: 肖
+postnominals: [] # 备注：若有待获学位可后续填写
 status:
-  icon: "💻"  # Emoji shown on avatar badge: 💻 developer, 🎨 designer, 🚀 startup, 🔬 researcher, 🎓 student
-role: Full-Stack Developer
-email: alex@example.com
+  icon: "🎮" # 改为游戏手柄更符合你独立游戏开发者的身份
+role: Indie Game Developer & Content Creator
+email: xiaokeyang1203@163.com
 bio: |
-  Full-stack developer with 5+ years of experience building scalable web applications.
-  Passionate about modern JavaScript, cloud architecture, and creating delightful user experiences.
+  专注于程序化内容生成 (PCG) 与游戏叙事的独立开发者。热爱探索具有“生命力”的虚拟世界，并致力于通过技术手段实现更具沉浸感的关卡设计与叙事体验。
 
 affiliations:
-  - name: Tech Corp
-    url: https://techcorp.example.com
+  - name: 独立开发者 (Indie)
+    url: "" # 备注：可填写你的itch.io或个人工作室官网
 
 links:
   - icon: at-symbol
-    url: mailto:alex@example.com
+    url: mailto:xiaokeyang1203@163.com
     label: E-mail Me
   - icon: brands/github
-    url: https://github.com/alexjohnson
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/in/alexjohnson/
-  - icon: brands/x
-    url: https://x.com/alexjohnson
+    url: https://github.com/huaps # 备注：根据你的baseURL推测的GitHub ID
+  - icon: brands/unity
+    url: "" # 建议加上Unity或itch.io链接展示WebGL作品
+  - icon: brands/bilibili # 备注：如果HugoBlox图标库支持，建议放上你分享LocoRoco等内容的视频频道
+    url: ""
 
 interests:
-  - Web Development
-  - Cloud Architecture
-  - Open Source
-  - Developer Experience
+  - Procedural Content Generation (PCG)
+  - Level Design & World Building
+  - Game Soundtrack Analysis
+  - Interactive Narrative
 
 education:
   - degree: B.S. Computer Science
-    institution: State University
-    start: 2015-09-01
-    end: 2019-05-31
+    institution: [请填写你的本科大学名称] # 备注：已知CS专业，需补充校名
+    start: [请填写开始年份]
+    end: [请填写毕业年份]
     summary: |
-      Focus on software engineering and distributed systems.
-      Senior project on distributed caching systems.
-    button:
-      text: View Project
-      url: https://github.com/alexjohnson/senior-project
-      icon: brands/github
+      专注于软件工程与图形学算法。研究方向包括 Voronoi 图与 Delaunay 三角剖分在游戏地形生成中的应用。
 
 experience:
-  - role: Senior Software Engineer
-    org: Tech Corp
-    start: 2023-01-01
+  - role: Indie Game Developer
+    org: Personal Projects
+    start: 2024-01-01 # 备注：建议按实际项目开始时间调整
     summary: |
-      Lead development of microservices architecture serving 1M+ users.
-      Improved API response time by 40% through optimization.
-      Mentored team of 5 junior developers.
-  - role: Full-Stack Developer
-    org: Startup Inc
-    start: 2021-06-01
-    end: 2022-12-31
+      - 独立开发基于 Unity 的生存建筑类游戏，实现基于 Voronoi 算法的网格系统与程序化建筑组件。
+      - 在 Unreal Engine 4.26/5 中应用 Chaos 物理破碎效果，提升 LBE 项目的交互体验。
+      - 参与多次 Game Jam，在极短时间内完成核心玩法迭代与技术验证。
+  - role: Content Creator
+    org: Bilibili / Social Media
+    start: 2026-04-01
     summary: |
-      Built and deployed 3 production applications from scratch.
-      Implemented CI/CD pipeline reducing deployment time by 60%.
-      Led migration from monolith to microservices architecture.
-  - role: Junior Developer
-    org: Web Agency
-    start: 2020-01-01
-    end: 2021-05-31
-    summary: |
-      Developed client websites using React and modern web technologies.
-      Participated in code reviews and agile ceremonies.
+      - 策划并制作游戏音乐分析视频系列，首期深入解析《LocoRoco》的语言系统与音乐风格。
 
 skills:
-  - name: Development
+  - name: Game Development
     items:
-      - label: TypeScript
+      - label: Unity & C#
         level: 5
-      - label: React
-        level: 5
-      - label: Node.js
-        level: 5
-      - label: Python
+      - label: Unreal Engine & C++
         level: 4
-  - name: DevOps
+      - label: PCG Algorithms (Voronoi/Delaunay)
+        level: 4
+  - name: Tools & Others
     items:
-      - label: Docker
+      - label: Git & GitHub Pages
         level: 4
-      - label: AWS
-        level: 4
-      - label: CI/CD
-        level: 5
+      - label: Handpan (手碟)
+        level: 3
 
 languages:
-  - name: English
+  - name: Chinese
     level: 5
     label: Native
+  - name: English
+    level: 4 # 备注：考虑到你计划去新加坡留学
+    label: Professional
 
-awards: []
+awards: [] # 备注：若有Game Jam获奖经历建议填入
